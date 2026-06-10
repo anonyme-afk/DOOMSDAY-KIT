@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOOMSDAY KIT: PC Command Center</title>
+    <style>
+        body { background-color: #0D0F0B; color: #E8EDE4; font-family: monospace; padding: 20px; }
+        .card { background-color: #161A12; border: 1px solid #4CAF50; padding: 20px; margin-bottom: 20px; }
+        h1, h2 { color: #4CAF50; text-transform: uppercase; letter-spacing: 2px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .btn { background-color: #4CAF50; color: #000; border: none; padding: 10px 15px; cursor: pointer; font-weight: bold; text-transform: uppercase; }
+        .status-dot { height: 10px; width: 10px; background-color: green; border-radius: 50%; display: inline-block; margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <h1><span class="status-dot"></span> COMMAND CENTER</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <h2>SYSTEM STATUS</h2>
+            <div id="status-content">Loading...</div>
+        </div>
+
+        <div class="card">
+            <h2>QUICK ACCESS</h2>
+            <br>
+            <p><a href="http://localhost:8081" target="_blank" style="color: #4CAF50">📚 Kiwix (Encyclopedias)</a></p>
+            <br>
+            <p><a href="http://localhost:8082" target="_blank" style="color: #4CAF50">🏫 Kolibri (Education)</a></p>
+            <br>
+            <p><a href="#" style="color: #4CAF50">🤖 AI Chat (Ollama RAG)</a></p>
+        </div>
+    </div>
+
+    <script>
+        fetch('/api/status')
+            .then(r => r.json())
+            .then(data => {
+                const html = `
+                    <p>Ollama: ${data.services.ollama.toUpperCase()}</p>
+                    <p>Kiwix: ${data.services.kiwix.toUpperCase()}</p>
+                    <p>Kolibri: ${data.services.kolibri.toUpperCase()}</p>
+                    <p>Storage Used: ${data.storage.used_gb} GB</p>
+                    <p>Storage Free: ${data.storage.free_gb} GB</p>
+                `;
+                document.getElementById('status-content').innerHTML = html;
+            });
+    </script>
+</body>
+</html>

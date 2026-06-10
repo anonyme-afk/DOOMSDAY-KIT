@@ -1,0 +1,171 @@
+{
+  "manifest_version": "2.0.0",
+  "last_updated": "2026-06-10T00:00:00Z",
+  "resources": [
+    {
+      "id": "gemma3_4b_ollama",
+      "name": "Gemma 3 4B (INT4) via Ollama",
+      "category": "ai",
+      "priority": 1,
+      "type": "model",
+      "version": "1.0",
+      "size_mb": 3000,
+      "description": "Multimodal text+image, optimal balance",
+      "required": true
+    },
+    {
+      "id": "qdrant_db",
+      "name": "Qdrant Vector DB",
+      "category": "service",
+      "priority": 1,
+      "type": "docker",
+      "version": "1.0",
+      "size_mb": 200,
+      "description": "Vector DB for RAG document uploads",
+      "required": true
+    },
+    {
+      "id": "wikipedia_en_full",
+      "name": "Wikipedia Full EN",
+      "category": "knowledge",
+      "priority": 2,
+      "type": "zim",
+      "version": "2025-01",
+      "size_mb": 99000,
+      "description": "Entire English Wikipedia",
+      "required": true
+    },
+    {
+      "id": "gutenberg_full_en",
+      "name": "Project Gutenberg (Full)",
+      "category": "knowledge",
+      "priority": 3,
+      "type": "zim",
+      "version": "2025-01",
+      "size_mb": 60000,
+      "description": "75,000+ public domain books",
+      "required": true
+    },
+    {
+      "id": "ifixit_en",
+      "name": "iFixit Repair Guides",
+      "category": "repair",
+      "priority": 2,
+      "type": "zim",
+      "version": "2025-01",
+      "size_mb": 5120,
+      "description": "Repair phones, hardware, machines",
+      "required": true
+    },
+    {
+      "id": "kolibri_server",
+      "name": "Kolibri + Khan Academy",
+      "category": "education",
+      "priority": 2,
+      "type": "docker",
+      "version": "0.19.0",
+      "size_mb": 25000,
+      "description": "Offline education platform, all subjects",
+      "required": true
+    },
+    {
+      "id": "protomaps_world",
+      "name": "ProtoMaps World",
+      "category": "maps",
+      "priority": 2,
+      "type": "pmtiles",
+      "version": "2025-01",
+      "size_mb": 75000,
+      "description": "Global offline vector maps",
+      "required": true
+    },
+    {
+      "id": "libreoffice_portable",
+      "name": "LibreOffice Portable",
+      "category": "software",
+      "priority": 3,
+      "type": "portable",
+      "version": "7.6",
+      "size_mb": 300,
+      "description": "Full office suite (Writer/Calc/Impress)",
+      "required": true
+    },
+    {
+      "id": "cyberchef_html",
+      "name": "CyberChef",
+      "category": "tools",
+      "priority": 3,
+      "type": "html",
+      "version": "10.0",
+      "size_mb": 10,
+      "description": "Offline encryption and decoding",
+      "required": true
+    },
+    {
+      "id": "keepass_portable",
+      "name": "KeePass Portable",
+      "category": "tools",
+      "priority": 3,
+      "type": "portable",
+      "version": "2.5",
+      "size_mb": 5,
+      "description": "Encrypted password manager",
+      "required": true
+    },
+    {
+      "id": "vlc_portable",
+      "name": "VLC Media Player Portable",
+      "category": "tools",
+      "priority": 3,
+      "type": "portable",
+      "version": "3.0",
+      "size_mb": 40,
+      "description": "Universal media player",
+      "required": true
+    },
+    {
+      "id": "notepad_plus_plus",
+      "name": "Notepad++ Portable",
+      "category": "tools",
+      "priority": 3,
+      "type": "portable",
+      "version": "8.5",
+      "size_mb": 10,
+      "description": "Advanced text and code editor",
+      "required": true
+    },
+    {
+      "id": "stackoverflow_full",
+      "name": "Stack Overflow",
+      "category": "tech_reference",
+      "priority": 5,
+      "type": "zim",
+      "version": "2025-01",
+      "size_mb": 50000,
+      "description": "Developer Q&A",
+      "required": false
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "category": "network",
+      "priority": 4,
+      "type": "software",
+      "version": "1.23",
+      "size_mb": 20,
+      "description": "P2P local file sync",
+      "required": false
+    },
+    {
+      "id": "nextcloud_aio",
+      "name": "Nextcloud AIO",
+      "category": "service",
+      "priority": 5,
+      "type": "docker",
+      "version": "latest",
+      "size_mb": 500,
+      "description": "Local cloud storage and collaborative documents",
+      "required": false
+    }
+  ]
+}

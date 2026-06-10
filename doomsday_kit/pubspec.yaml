@@ -1,0 +1,36 @@
+name: doomsday_kit
+description: The offline survival system for your secondary phone. Silent. Automatic. Ready before you need it.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  dio: ^5.4.3
+  workmanager: ^0.5.2
+  path_provider: ^2.1.2
+  flutter_secure_storage: ^9.0.0
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  # Note: kiwix_lib and mediapipe bindings need specific local/native setups. 
+  # These are placeholders for the architectural implementation.
+  kiwix_lib: any 
+  mediapipe_llm_inference: any
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/survival/
+    - assets/icons/
